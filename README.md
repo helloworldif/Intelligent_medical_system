@@ -1,0 +1,2 @@
+# Intelligent_medical_system
+Intelligent_medical_system by HarmonyOS
