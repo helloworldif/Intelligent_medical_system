@@ -1,0 +1,57 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\HELLO WORLD\\.ohos\\config\\default_Intelligent_medical_system_UGWDKSY0EMA-DWQjjWGBSv8gsd44Sb5zS31RYRaY0Dg=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B414C0824B65384A2F0D5B57FCBE293863EDB17B23F7D37E07D05660CA65D50C68E7EBB13D8AF79",
+          "profile": "C:\\Users\\HELLO WORLD\\.ohos\\config\\default_Intelligent_medical_system_UGWDKSY0EMA-DWQjjWGBSv8gsd44Sb5zS31RYRaY0Dg=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\HELLO WORLD\\.ohos\\config\\default_Intelligent_medical_system_UGWDKSY0EMA-DWQjjWGBSv8gsd44Sb5zS31RYRaY0Dg=.p12",
+          "storePassword": "0000001BCE72BCBB1F492488D0E2E46E7AA05DC7A563CF2E4CB86C07FD03C531735A5C0EDCFDFE51BF4FCC"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compileSdkVersion": "6.0.2(22)",
+        "targetSdkVersion": "6.0.2(22)",
+        "compatibleSdkVersion": "6.0.1(21)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
